@@ -1,0 +1,5 @@
+name,category,address,city,state,phone,website,rating,review_count
+Joe's Plumbing,Plumber,"12 Elm St, Springfield, IL 62701",Springfield,IL,(555) 010-0100,http://127.0.0.1:8765/,4.8,63
+Maria's Kitchen,Mexican restaurant,"400 Main St, Springfield, IL 62701",Springfield,IL,(555) 010-0200,,4.6,212
+Lakeside Salon,Hair salon,"9 Lake Rd, Springfield, IL 62704",Springfield,IL,(555) 010-0300,https://www.facebook.com/lakesidesalon,4.9,88
+Modern Co,Electrician,"1 Tech Way, Springfield, IL",Springfield,IL,(555) 010-0400,https://example.com/,4.2,10
